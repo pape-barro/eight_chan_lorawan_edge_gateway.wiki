@@ -7,7 +7,7 @@ Hardware Connection:
 In order to establish a SPI connection between the iC880A-SPI and the host system, the
 following pins have to be used as minimum wiring set:
 
-![1](https://github.com/pape-barro/eight_chan_lorawan_edge_gateway/blob/master/content/1.png)
+![iC880A-SPI and host SPI coneection](https://github.com/pape-barro/eight_chan_lorawan_edge_gateway/blob/master/content/1.png)
 
 The power pins (21, 22) have to be connected to a power source that is able to provide more than 700 mA.
 
